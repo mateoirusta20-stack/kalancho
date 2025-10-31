@@ -1,0 +1,163 @@
+ <html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Concesionaria de Autos - KALANCHOcar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #adadad;
+        }
+        header {
+            background-image : url(../IMAGENES/BANER.jpeg);
+            color: rgb(255, 0, 0);
+            padding: 10px 0;
+            text-align: center;
+            height: 20%;
+           width: 100%;
+           background-repeat: no-repeat;
+           background-size: cover;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #302d2d;
+            padding: 10px;
+        }
+        nav a {
+            color: rgb(248, 5, 5);
+            text-decoration: none;
+            padding: 8px 16px;
+        }
+        nav a:hover {
+            background-color: #666;
+            border-radius: 5px;
+        }
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+        .autos {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .auto {
+            background-color: rgb(110, 110, 110);
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid #fc0000;
+            border-radius: 5px;
+            width: 300px;
+        }
+        .auto img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #ff0202;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        #xd
+    {
+        height: 200px;
+        width: 200px;
+        position: relative;
+        right:600px ;
+        bottom: 50px;
+        
+    }
+    #ini
+{
+    color: #ff0202;
+    position: relative;
+    left: 500px;
+    height: 50px;
+    background-color: #666;
+    bottom: 50px;
+
+
+}
+#xdd
+    {
+    color: #ff0202;
+    position: relative;
+    left: 700px;
+    height: 50px;
+    background-color: #666;
+    bottom: 60px;
+
+    }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Concesionaria de Autos - KALANCHOcar</h1>
+    <p>Los mejores autos a los mejores precios</p>
+    <img src="../IMAGENES/LOGO.jpeg" alt="" id="xd" >
+</header>
+
+<nav>
+    <a href="../HTML/inicio.html"></a>
+    <a href="../HTML/verAutos.html">Autos</a>
+    <a href="../HTML/ofertas.html">Ofertas</a>
+    <a href="../HTML/contactos.html">Contacto</a>
+    <a href="#sobre-nosotros">Sobre Nosotros</a>
+</nav>
+
+<section id="autos">
+    <h2>Autos Disponibles</h2>
+    <div class="autos">
+        <div class="auto">
+            <h3>Ford Mustang</h3>
+            <img src="../IMAGENES/MUSTAN.jpg" alt="Ford Mustang">
+            <p>Precio: $50,000</p>
+            <p>Potente motor V8, diseño icónico y toda la tecnología de vanguardia.</p>
+        </div>
+        <div class="auto">
+            <h3>Chevrolet Camaro</h3>
+            <img src="../IMAGENES/CAMARO.jpg" alt="Chevrolet Camaro">
+            <p>Precio: $55,000</p>
+            <p>Diseño deportivo con una experiencia de manejo única, destacado por sentimiento elegancia y maldad.</p>
+        </div>
+        <div class="auto">
+            <h3>Toyota Corolla</h3>
+            <img src="../IMAGENES/COROLLA.jpeg" alt="Toyota Corolla">
+            <p>Precio: $20,000</p>
+            <p>Fiabilidad, eficiencia de combustible y seguridad insuperable.</p>
+        </div>
+    </div>
+</section>
+
+<section id="ofertas">
+    <h2>Ofertas Especiales</h2>
+    <p>¡Visítanos para descubrir nuestras ofertas del mes en modelos seleccionados!</p>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+    <p>Teléfono: 22777777</p>
+    <p>Email: contacto@fastandkalancho.com</p>
+    <p>Dirección: En tu corazon bb</p>
+</section>
+
+<section id="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>En FAST AND KALANCHOS nos dedicamos a ofrecer los mejores autos nuevos y usados, con un enfoque en la satisfacción del cliente.</p>
+</section>
+
+<footer>
+    <p>&copy; 2024 Kanchocar. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

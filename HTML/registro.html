@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Concesionaria de Autos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1f1818;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url('https://cdn.pixabay.com/photo/2017/08/30/03/34/car-2699053_1280.jpg');
+            background-size: cover;
+        }
+
+        .container {
+            background-color: #adadad;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff0000;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333232;
+        }
+
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ff0707;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #bd2f0cdc;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #1e6fa5;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #fc0303;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Registro Concesionaria</h1>
+
+        <form action="../PHP/registrarCliente.php" method="post">
+            <label for="IDcliente">Carnet de Identidad:</label>
+            <input type="number" id="password" name="IDcliente" required placeholder="Carnet de Identidad">
+
+            <label for="Nombre">Nombre:</label>
+            <input type="text" id="password" name="Nombre" required placeholder="Nombre">
+
+            <label for="Apellido">Apellido:</label>
+            <input type="text" id="password" name="Apellido" required placeholder="Apellido">
+
+            <label for="Correo">Correo:</label>
+            <input type="email" id="password" name="Correo" required placeholder="Correo">
+
+            <label for="Celular">Celular:</label>
+            <input type="number" id="password" name="Celular" required placeholder="Celular">
+
+            <label for="UsuarioCliente">Nombre de Usuario:</label>
+            <input type="text" id="password" name="UsuarioCliente" required placeholder="Nombre de Usuario">
+            
+            <label for="passCliente">Contraseña:</label>
+            <input type="password" id="password" name="passCliente" required placeholder="Contraseña">
+
+            <input type="submit" value="Registrar">
+            <input type="reset"value="borrar">
+        </form>
+
+        <div class="footer">
+            <a href="iniciosesion.html" class="login-link">¿ya tienes cuenta? inicia sesion aqui</a>
+            <p>&copy; 2024 Concesionaria de autos KALANCHOcar. Todos los derechos reservados.</p>
+        </div>
+    </div>
+
+</body>
+</html>

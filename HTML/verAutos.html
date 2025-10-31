@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Autos Disponibles - KALANCHOcar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #adadad;
+        }
+        header {
+            background-color: #000000;
+            color: rgb(255, 0, 0);
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #302d2d;
+            padding: 10px;
+        }
+        nav a {
+            color: rgb(248, 5, 5);
+            text-decoration: none;
+            padding: 8px 16px;
+        }
+        nav a:hover {
+            background-color: #666;
+            border-radius: 5px;
+        }
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+        .autos {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .auto {
+            background-color: rgb(110, 110, 110);
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid #fc0000;
+            border-radius: 5px;
+            width: 300px;
+        }
+        .auto img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #ff0202;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Autos Disponibles - KALANCHOcar</h1>
+</header>
+
+<nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="ofertas.html">Ofertas</a>
+    <a href="contactos.html">Contacto</a>
+</nav>
+
+<section id="autos">
+    <h2>Autos Disponibles</h2>
+    <div class="autos">
+        <div class="auto">
+            <h3>Ford Mustang</h3>
+            <img src="../IMAGENES/MUSTAN.jpg" alt="Ford Mustang">
+            <p>Precio: $50,000</p>
+            <p>Potente motor V8, diseño icónico y toda la tecnología de vanguardia.</p>
+        </div>
+        <div class="auto">
+            <h3>Chevrolet Camaro</h3>
+            <img src="../IMAGENES/CAMARO.jpg" alt="Chevrolet Camaro">
+            <p>Precio: $55,000</p>
+            <p>Diseño deportivo con una experiencia de manejo única, destacado por su elegancia y potencia.</p>
+        </div>
+        <div class="auto">
+            <h3>Toyota Corolla</h3>
+            <img src="../IMAGENES/COROLLA.jpeg" alt="Toyota Corolla">
+            <p>Precio: $20,000</p>
+            <p>Fiabilidad, eficiencia de combustible y seguridad insuperable.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2024 Kanchocar. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

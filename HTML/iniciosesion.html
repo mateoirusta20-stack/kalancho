@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #333333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .register-container {
+            background-color: rgb(112, 111, 111);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+        h2 {
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #fd2121;
+            border: none;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background-color: #7c837a;
+        }
+        .login-link {
+            text-align: center;
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="register-container">
+        <h2>Inicia Sesion aqui </h2>
+        <form action="../PHP/iniciarsesion.php" method="POST">
+            <div class="form-group">
+                <label for="user">Nombre de Usuario:</label>
+                <input type="text" id="username" name="user" required placeholder="NOMBRE DE USUARIO">
+            </div>
+            <div class="form-group">
+                <label for="pass">Contraseña:</label>
+                <input type="password" id="confirm-password" name="pass" required placeholder="CONTRASEÑA">
+            </div>
+            <button type="submit" class="btn">Iniciar Sesion</button>
+        </form>
+        <a href="registro.html" class="login-link">¿no tienes una cuenta? Registrate aquí</a>
+    </div>
+
+</body>
+</html>
